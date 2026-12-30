@@ -10,7 +10,7 @@ def sample_var_std(x: list) -> dict:
     deviations = np.zeros(x_array.shape)
     deviations = np.square(x_array - sample_mean)
     
-    variance = np.sum(deviations)/(len(x)-1)
+    variance = deviations.sum()/(len(x)-1)
     std = np.sqrt(variance)
     
     return {"variance": variance, "standard_deviation": std}
